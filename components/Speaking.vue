@@ -7,19 +7,19 @@ import { speakingItems } from "~/data/site";
     <p
       class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-blue-400"
     >
-      Speaking and community
+      Elsewhere
     </p>
     <h2
       class="mt-3 font-display text-3xl font-medium tracking-tight text-white sm:text-[2rem]"
     >
-      Talks, writing, podcasts, and advisory
+      Speaking &amp; writing
     </h2>
 
     <ul class="mt-8 divide-y divide-zinc-800/80 border-y border-zinc-800/80">
       <li
         v-for="item in speakingItems"
         :key="item.title"
-        class="flex flex-col gap-2 py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
+        class="flex flex-col gap-2 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
       >
         <div class="min-w-0">
           <NuxtLink
@@ -27,7 +27,7 @@ import { speakingItems } from "~/data/site";
             :to="item.url"
             target="_blank"
             rel="noopener noreferrer"
-            class="group inline-flex items-baseline gap-1.5 rounded font-medium text-blue-400 transition-colors hover:text-blue-300 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+            class="group inline-flex items-baseline gap-1.5 rounded font-medium text-zinc-200 transition-colors hover:text-blue-300 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
           >
             <span>{{ item.title }}</span>
             <span

@@ -12,24 +12,16 @@ import { selectedWorkItems } from "~/data/site";
     <h2
       class="mt-3 font-display text-3xl font-medium tracking-tight text-white sm:text-[2rem]"
     >
-      Systems built from real work
+      What I’ve built
     </h2>
 
     <div class="mt-8 space-y-6">
       <article
         v-for="item in selectedWorkItems"
         :key="item.title"
-        class="rounded-lg border p-6 transition-colors"
-        :class="
-          item.featured
-            ? 'border-blue-500/30 bg-blue-950/25 hover:border-blue-500/50'
-            : 'border-zinc-800 bg-zinc-900/70 hover:border-zinc-700'
-        "
+        class="rounded-lg border border-zinc-800 bg-zinc-900/70 p-5 sm:p-6"
       >
-        <p
-          class="font-mono text-xs font-medium uppercase tracking-[0.16em]"
-          :class="item.featured ? 'text-blue-400' : 'text-zinc-400'"
-        >
+        <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-zinc-400">
           <span :class="item.organizationHighlight ? 'text-atomic' : ''">{{
             item.organization
           }}</span>
@@ -66,20 +58,20 @@ import { selectedWorkItems } from "~/data/site";
             <span class="sr-only"> (opens in new tab)</span>
           </NuxtLink>
         </div>
-        <ul class="mt-5 flex flex-wrap gap-2" aria-label="Focus areas">
+        <ol
+          v-if="item.workflow"
+          aria-label="Planning workflow"
+          class="mt-6 flex flex-col items-center gap-2 rounded-md border border-blue-400/20 bg-blue-950/20 px-4 py-5 text-sm text-blue-100 sm:flex-row sm:justify-evenly"
+        >
           <li
-            v-for="tag in item.tags"
-            :key="tag"
-            class="rounded-full border px-2.5 py-1 text-xs"
-            :class="
-              item.featured
-                ? 'border-blue-500/25 bg-blue-950/50 text-blue-200'
-                : 'border-zinc-800 bg-zinc-950/70 text-zinc-300'
-            "
+            v-for="(step, index) in item.workflow"
+            :key="step"
+            class="flex flex-col items-center gap-2 sm:contents"
           >
-            {{ tag }}
+            <span v-if="index" aria-hidden="true" class="rotate-90 text-blue-400 sm:rotate-0">→</span>
+            {{ step }}
           </li>
-        </ul>
+        </ol>
       </article>
     </div>
   </section>

@@ -22,8 +22,7 @@ export type SelectedWorkItem = {
   title: string;
   paragraphs: string[];
   links?: SelectedWorkLink[];
-  tags: string[];
-  featured?: boolean;
+  workflow?: string[];
 };
 
 export type ApproachStep = {
@@ -75,6 +74,7 @@ export const navItems: NavItem[] = [
   { id: "work", to: "/#work", text: "Work" },
   { id: "approach", to: "/#approach", text: "Approach" },
   { id: "experience", to: "/#experience", text: "Experience" },
+  { id: "personal", to: "/#personal", text: "Personal" },
   { id: "speaking", to: "/#speaking", text: "Speaking" },
   { id: "connect", to: "/#connect", text: "Connect" },
 ];
@@ -111,20 +111,11 @@ export const selectedWorkItems: SelectedWorkItem[] = [
   {
     organization: "Atomic",
     organizationHighlight: true,
-    category: "Customer Operations",
-    title: "Customer operations in Pylon",
+    category: "Developer experience",
+    title: "Making Atomic’s APIs easier to adopt",
     paragraphs: [
-      "Customer requests were scattered across calls, Slack, email, spreadsheets, and issue trackers. I centralized intake in Pylon, connected requests to customer context, and defined ownership and escalation paths across implementation, support, reporting, and engineering.",
-    ],
-    tags: ["Workflow discovery", "Systems design", "Cross-functional adoption"],
-  },
-  {
-    organization: "Atomic",
-    organizationHighlight: true,
-    category: "Developer Experience",
-    title: "Executable developer experience",
-    paragraphs: [
-      "Built and connected API guidance, quickstarts, Postman workflows, demos, videos, SDK and webhook enablement, and release notes so developers and internal teams have working paths through Atomic’s platform.",
+      "Reading an API reference is one thing. Getting a request to work in your own environment is another.",
+      "I built quickstarts, Postman collections, and demos so developers could run a working example, inspect the response, and adapt it to their integration. Our own teams could use the same examples to walk customers through an integration.",
     ],
     links: [
       {
@@ -140,17 +131,26 @@ export const selectedWorkItems: SelectedWorkItem[] = [
         url: "https://www.youtube.com/@atomic.financial",
       },
     ],
-    tags: ["Developer adoption", "Docs & quickstarts", "Self-service enablement"],
   },
   {
-    organization: "Personal Lab",
-    category: "Applied AI",
-    title: "AI operating layer for everyday work",
+    organization: "Atomic",
+    organizationHighlight: true,
+    category: "Customer operations",
+    title: "Giving customer requests a single home",
     paragraphs: [
-      "Testing a local-first AI workflow layer for personal and household ops across Linear, Calendar, a local Markdown knowledge graph, and selected shared Notion pages, focused on explicit sources of truth, draft-first safeguards, and staying useful over time.",
+      "A request might start on a call, move to Slack, and end up in a spreadsheet. Finding out who owned it meant retracing that path.",
+      "I brought intake into Pylon and defined how requests move between implementation, support, and engineering. The team could see the customer context, who owned the next step, and when to escalate.",
     ],
-    tags: ["AI workflows", "Tool routing", "Safeguards"],
-    featured: true,
+  },
+  {
+    organization: "Personal lab",
+    category: "Applied AI",
+    title: "Building my personal AI operating system",
+    paragraphs: [
+      "I’m experimenting with a simple question. Can an assistant help me plan my day without giving me another inbox to manage?",
+      "I keep tasks in Linear, commitments on my calendar, and notes in local Markdown files. The assistant checks those sources and drafts a plan I can review before anything changes.",
+    ],
+    workflow: ["Tasks, calendar & notes", "AI drafts a plan", "I review it"],
   },
 ];
 
@@ -159,19 +159,19 @@ export const approachSteps: ApproachStep[] = [
     number: "01",
     title: "Start with real friction",
     description:
-      "Look across tickets, handoffs, docs, and customer calls for what actually repeats, not just the loudest one-off ask.",
+      "I look for the question that keeps coming up on customer calls, then follow it through the tickets and docs.",
   },
   {
     number: "02",
     title: "Build a small, useful fix",
     description:
-      "Wire up the workflow, tool, queue, or doc needed to move the work without over-engineering it.",
+      "Sometimes a working example is enough. I try it with the next person who gets stuck.",
   },
   {
     number: "03",
     title: "Hand it off cleanly",
     description:
-      "Document the pattern, set clear owners, and measure what changed so it runs without a permanent bottleneck.",
+      "I write down what worked, agree on who owns it, and check whether the same question keeps coming back.",
   },
 ];
 
@@ -183,7 +183,7 @@ export const experienceItems: ExperienceItem[] = [
     ],
     current: true,
     description:
-      "Helping take new products and platform expansions from early customer pitches through first implementations, beta go-lives with Product and Engineering, and repeatable handoffs to client operations.",
+      "I work on early customer pitches and beta launches with Product and Engineering, then help client operations take over ongoing delivery.",
   },
   {
     role: "Director of Developer Relations",

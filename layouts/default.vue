@@ -17,18 +17,18 @@ const activeSection = useActiveSection();
       class="sticky top-0 z-20 border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur lg:hidden"
     >
       <div
-        class="mx-auto flex max-w-3xl items-center justify-center px-3 py-2.5 sm:justify-start sm:px-4"
+        class="mx-auto flex max-w-3xl items-center justify-center px-3 py-1.5 sm:justify-start sm:px-4"
       >
         <nav
           aria-label="Primary navigation"
-          class="flex min-w-0 items-center justify-center gap-1 overflow-x-auto sm:-ml-2.5 sm:justify-start"
+          class="grid w-full grid-cols-3 gap-1 sm:-ml-2.5 sm:flex"
         >
           <NuxtLink
             v-for="item in navItems"
             :key="item.to"
             :to="item.to"
             :aria-current="activeSection === item.id ? 'location' : undefined"
-            class="inline-flex min-h-[36px] items-center whitespace-nowrap rounded px-2 py-1.5 text-[13px] font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 sm:px-2.5 sm:text-sm"
+            class="inline-flex min-h-[36px] items-center justify-center rounded px-1 py-1.5 text-[13px] font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 sm:px-2.5 sm:text-sm"
             :class="
               activeSection === item.id
                 ? 'bg-zinc-800 text-white'

@@ -12,13 +12,12 @@ import { siteConfig } from "~/data/site";
       <span class="text-atomic">{{ siteConfig.company }}</span>
     </p>
     <h1
-      class="mt-5 font-display text-4xl font-medium leading-[1.12] tracking-tight text-white sm:text-5xl"
+      class="mt-5 max-w-2xl text-balance font-display text-4xl font-medium leading-[1.12] tracking-tight text-white sm:text-5xl"
     >
-      Building clear paths for<br />
-      developers and teams.
+      I help technical products reach their first customers.
     </h1>
     <p class="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-      I work on Strategic Initiatives in the Product org at
+      I’m Trey, a software engineer turned developer relations leader. At
       <NuxtLink
         :to="siteConfig.companyUrl"
         target="_blank"
@@ -27,10 +26,9 @@ import { siteConfig } from "~/data/site";
       >
         {{ siteConfig.company
         }}<span class="sr-only"> (opens in new tab)</span></NuxtLink
-      >, helping take new products from early customer conversations through
-      first implementations, beta go-lives, and handoff to client operations.
-      Lately, I’ve also been experimenting with AI workflows for day-to-day
-      coordination and ops.
+      >, I work with customers, product managers, and engineers to take new
+      products from the first conversation to a live integration. Then I help
+      the team make the next launch easier.
     </p>
 
     <div class="mt-8 flex flex-wrap gap-3">

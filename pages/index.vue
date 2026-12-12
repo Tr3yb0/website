@@ -77,6 +77,7 @@ useHead({
     <SelectedWork />
     <Approach />
     <Experience />
+    <Personal />
     <Speaking />
     <Contact />
     <TBFooter class="mt-14" />
