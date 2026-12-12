@@ -5,7 +5,7 @@ import { approachSteps } from "~/data/site";
 <template>
   <section id="approach" class="mt-24 scroll-mt-24">
     <p
-      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-blue-400"
+      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-forest-400"
     >
       Approach
     </p>
@@ -21,7 +21,7 @@ import { approachSteps } from "~/data/site";
         :key="step.number"
         class="border-t border-zinc-800 pt-5"
       >
-        <p class="font-mono text-sm font-medium text-blue-400">
+        <p class="font-mono text-sm font-medium text-forest-400">
           {{ step.number }}
         </p>
         <h3 class="mt-3 text-lg font-semibold text-white">

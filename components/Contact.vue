@@ -8,7 +8,7 @@ import { connectTopics, siteConfig } from "~/data/site";
     class="mt-24 scroll-mt-24 rounded-lg border border-zinc-800 bg-zinc-900/70 p-7"
   >
     <p
-      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-blue-400"
+      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-forest-400"
     >
       Connect
     </p>
@@ -37,7 +37,7 @@ import { connectTopics, siteConfig } from "~/data/site";
         :to="siteConfig.linkedinUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="group inline-flex items-center gap-1.5 rounded bg-blue-600 px-5 py-3 font-medium text-white transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+        class="group inline-flex items-center gap-1.5 rounded bg-forest-600 px-5 py-3 font-medium text-white transition-colors hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         <span>LinkedIn</span>
         <span
@@ -51,7 +51,7 @@ import { connectTopics, siteConfig } from "~/data/site";
         :to="siteConfig.githubUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="group inline-flex items-center gap-1.5 rounded border border-zinc-700 px-5 py-3 font-medium text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+        class="group inline-flex items-center gap-1.5 rounded border border-zinc-700 px-5 py-3 font-medium text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         <span>GitHub</span>
         <span

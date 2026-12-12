@@ -5,7 +5,7 @@ import { experienceItems } from "~/data/site";
 <template>
   <section id="experience" class="mt-24 scroll-mt-24">
     <p
-      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-blue-400"
+      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-forest-400"
     >
       Experience
     </p>
@@ -20,7 +20,7 @@ import { experienceItems } from "~/data/site";
         v-for="item in experienceItems"
         :key="item.role"
         class="border-l-2 pl-5"
-        :class="item.current ? 'border-atomic' : 'border-zinc-700'"
+        :class="item.current ? 'border-forest-400' : 'border-zinc-700'"
       >
         <div class="flex flex-wrap items-center gap-2.5">
           <h3 class="text-lg font-semibold text-white">
@@ -28,7 +28,7 @@ import { experienceItems } from "~/data/site";
           </h3>
           <span
             v-if="item.current"
-            class="rounded-full border border-atomic/30 bg-atomic/10 px-2.5 py-0.5 font-mono text-xs text-atomic-light"
+            class="rounded-full border border-forest-400/30 bg-forest-400/10 px-2.5 py-0.5 font-mono text-xs text-forest-300"
           >
             Current
           </span>
@@ -47,8 +47,8 @@ import { experienceItems } from "~/data/site";
               class="rounded hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
               :class="
                 company.highlight
-                  ? 'font-medium text-atomic hover:text-atomic-light focus-visible:outline-atomic'
-                  : 'text-zinc-300 hover:text-white focus-visible:outline-blue-400'
+                  ? 'font-medium text-forest-400 hover:text-forest-300 focus-visible:outline-forest-400'
+                  : 'text-zinc-300 hover:text-white focus-visible:outline-forest-400'
               "
             >
               {{ company.name }}<span class="sr-only"> (opens in new tab)</span>

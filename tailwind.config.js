@@ -5,9 +5,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        atomic: {
-          DEFAULT: "#9089FC",
-          light: "#B4A9FF",
+        forest: {
+          100: "#D5EFDF",
+          300: "#9CDBB2",
+          400: "#6BC18C",
+          600: "#237345",
+          700: "#195B36",
+          950: "#0C291B",
         },
       },
       fontFamily: {

@@ -5,7 +5,7 @@ import { selectedWorkItems } from "~/data/site";
 <template>
   <section id="work" class="mt-24 scroll-mt-24">
     <p
-      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-blue-400"
+      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-forest-400"
     >
       Selected work
     </p>
@@ -22,7 +22,7 @@ import { selectedWorkItems } from "~/data/site";
         class="rounded-lg border border-zinc-800 bg-zinc-900/70 p-5 sm:p-6"
       >
         <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-zinc-400">
-          <span :class="item.organizationHighlight ? 'text-atomic' : ''">{{
+          <span :class="item.organizationHighlight ? 'text-forest-400' : ''">{{
             item.organization
           }}</span>
           <span> · {{ item.category }}</span>
@@ -47,7 +47,7 @@ import { selectedWorkItems } from "~/data/site";
             :to="link.url"
             target="_blank"
             rel="noopener noreferrer"
-            class="group inline-flex items-baseline gap-1 rounded font-medium text-atomic transition-colors hover:text-atomic-light hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-atomic"
+            class="group inline-flex items-baseline gap-1 rounded font-medium text-forest-400 transition-colors hover:text-forest-300 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
           >
             <span>{{ link.label }}</span>
             <span
@@ -61,14 +61,14 @@ import { selectedWorkItems } from "~/data/site";
         <ol
           v-if="item.workflow"
           aria-label="Planning workflow"
-          class="mt-6 flex flex-col items-center gap-2 rounded-md border border-blue-400/20 bg-blue-950/20 px-4 py-5 text-sm text-blue-100 sm:flex-row sm:justify-evenly"
+          class="mt-6 flex flex-col items-center gap-2 rounded-md border border-forest-400/20 bg-forest-950/20 px-4 py-5 text-sm text-forest-100 sm:flex-row sm:justify-evenly"
         >
           <li
             v-for="(step, index) in item.workflow"
             :key="step"
             class="flex flex-col items-center gap-2 sm:contents"
           >
-            <span v-if="index" aria-hidden="true" class="rotate-90 text-blue-400 sm:rotate-0">→</span>
+            <span v-if="index" aria-hidden="true" class="rotate-90 text-forest-400 sm:rotate-0">→</span>
             {{ step }}
           </li>
         </ol>

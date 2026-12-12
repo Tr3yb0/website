@@ -11,7 +11,7 @@ import { siteConfig, socialProfiles } from "~/data/site";
         :to="siteConfig.companyUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="rounded font-medium text-atomic hover:text-atomic-light hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-atomic"
+        class="rounded font-medium text-forest-400 hover:text-forest-300 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         {{ siteConfig.company
         }}<span class="sr-only"> (opens in new tab)</span>
@@ -26,7 +26,7 @@ import { siteConfig, socialProfiles } from "~/data/site";
         target="_blank"
         rel="noopener noreferrer"
         :aria-label="`${profile.name} (opens in new tab)`"
-        class="inline-flex rounded p-1.5 text-zinc-300 transition-colors hover:bg-zinc-800/80 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+        class="inline-flex rounded p-1.5 text-zinc-300 transition-colors hover:bg-zinc-800/80 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         <Icon :name="profile.icon" class="h-7 w-7" aria-hidden="true" />
       </NuxtLink>

@@ -1,11 +1,21 @@
 <script setup lang="ts">
-import { speakingItems } from "~/data/site";
+import { speakingItems, type SpeakingItem } from "~/data/site";
+
+const writingStyle = "border-forest-400/25 bg-forest-400/10 text-forest-300";
+const formatStyles: Record<SpeakingItem["format"], string> = {
+  Article: writingStyle,
+  Articles: writingStyle,
+  Talk: "border-sky-300/20 bg-sky-300/5 text-sky-200",
+  Demo: "border-amber-300/20 bg-amber-300/5 text-amber-200",
+  Podcast: "border-violet-300/20 bg-violet-300/5 text-violet-200",
+  Advisory: "border-stone-300/20 bg-stone-300/5 text-stone-300",
+};
 </script>
 
 <template>
   <section id="speaking" class="mt-24 scroll-mt-24">
     <p
-      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-blue-400"
+      class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-forest-400"
     >
       Elsewhere
     </p>
@@ -27,7 +37,7 @@ import { speakingItems } from "~/data/site";
             :to="item.url"
             target="_blank"
             rel="noopener noreferrer"
-            class="group inline-flex items-baseline gap-1.5 rounded font-medium text-zinc-200 transition-colors hover:text-blue-300 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+            class="group inline-flex items-baseline gap-1.5 rounded font-medium text-zinc-200 transition-colors hover:text-forest-300 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
           >
             <span>{{ item.title }}</span>
             <span
@@ -44,7 +54,8 @@ import { speakingItems } from "~/data/site";
         </div>
 
         <span
-          class="w-fit shrink-0 rounded-full border border-zinc-800 bg-zinc-900 px-2.5 py-0.5 font-mono text-xs text-zinc-400"
+          class="w-fit shrink-0 rounded-full border px-2.5 py-0.5 font-mono text-xs"
+          :class="formatStyles[item.format]"
         >
           {{ item.format }}
         </span>

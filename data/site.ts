@@ -45,7 +45,7 @@ export type ExperienceItem = {
 };
 
 export type SpeakingItem = {
-  format: string;
+  format: "Article" | "Articles" | "Talk" | "Demo" | "Podcast" | "Advisory";
   title: string;
   source: string;
   url?: string;

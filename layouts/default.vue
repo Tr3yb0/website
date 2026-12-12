@@ -8,7 +8,7 @@ const activeSection = useActiveSection();
   <div>
     <a
       href="#main-content"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-blue-400"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-forest-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-forest-400"
     >
       Skip to main content
     </a>
@@ -28,10 +28,10 @@ const activeSection = useActiveSection();
             :key="item.to"
             :to="item.to"
             :aria-current="activeSection === item.id ? 'location' : undefined"
-            class="inline-flex min-h-[36px] items-center justify-center rounded px-1 py-1.5 text-[13px] font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 sm:px-2.5 sm:text-sm"
+            class="inline-flex min-h-[36px] items-center justify-center rounded px-1 py-1.5 text-[13px] font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400 sm:px-2.5 sm:text-sm"
             :class="
               activeSection === item.id
-                ? 'bg-zinc-800 text-white'
+                ? 'bg-forest-950 text-forest-100'
                 : 'text-zinc-400 hover:bg-zinc-800/70 hover:text-zinc-100'
             "
           >
