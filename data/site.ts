@@ -110,6 +110,16 @@ export const selectedWorkItems: SelectedWorkItem[] = [
   {
     organization: "Atomic",
     organizationHighlight: true,
+    category: "Product delivery",
+    title: "From first conversation to first implementation",
+    paragraphs: [
+      "Bringing the customer perspective into the design process helps shape how a product works in the real world. Understanding customer goals, technical environments, and existing workflows early informs both product decisions and implementation strategy.",
+      "I work alongside customers, Product, and Engineering to carry that perspective from initial discovery through design, beta launches, and the first production implementations.",
+    ],
+  },
+  {
+    organization: "Atomic",
+    organizationHighlight: true,
     category: "Developer experience",
     title: "Making Atomic’s APIs easier to adopt",
     paragraphs: [
