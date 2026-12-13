@@ -58,20 +58,6 @@ import { selectedWorkItems } from "~/data/site";
             <span class="sr-only"> (opens in new tab)</span>
           </NuxtLink>
         </div>
-        <ol
-          v-if="item.workflow"
-          aria-label="Planning workflow"
-          class="mt-6 flex flex-col items-center gap-2 rounded-md border border-forest-400/20 bg-forest-800/40 px-4 py-5 text-sm text-forest-100 sm:flex-row sm:justify-evenly"
-        >
-          <li
-            v-for="(step, index) in item.workflow"
-            :key="step"
-            class="flex flex-col items-center gap-2 sm:contents"
-          >
-            <span v-if="index" aria-hidden="true" class="rotate-90 text-forest-400 sm:rotate-0">→</span>
-            {{ step }}
-          </li>
-        </ol>
       </article>
     </div>
   </section>

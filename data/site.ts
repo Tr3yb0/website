@@ -22,7 +22,6 @@ export type SelectedWorkItem = {
   title: string;
   paragraphs: string[];
   links?: SelectedWorkLink[];
-  workflow?: string[];
 };
 
 export type ApproachStep = {
@@ -141,16 +140,6 @@ export const selectedWorkItems: SelectedWorkItem[] = [
       "A request might start on a call, move to Slack, and end up in a spreadsheet. Finding out who owned it meant retracing that path.",
       "I brought intake into Pylon and defined how requests move between implementation, support, and engineering. The team could see the customer context, who owned the next step, and when to escalate.",
     ],
-  },
-  {
-    organization: "Personal lab",
-    category: "Applied AI",
-    title: "Building my personal AI operating system",
-    paragraphs: [
-      "I’m experimenting with a simple question. Can an assistant help me plan my day without giving me another inbox to manage?",
-      "I keep tasks in Linear, commitments on my calendar, and notes in local Markdown files. The assistant checks those sources and drafts a plan I can review before anything changes.",
-    ],
-    workflow: ["Tasks, calendar & notes", "AI drafts a plan", "I review it"],
   },
 ];
 
