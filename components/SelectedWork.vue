@@ -19,7 +19,7 @@ import { selectedWorkItems } from "~/data/site";
       <article
         v-for="item in selectedWorkItems"
         :key="item.title"
-        class="rounded-lg border border-zinc-800 bg-zinc-900/70 p-5 sm:p-6"
+        class="rounded-lg border border-zinc-800 bg-forest-900/70 p-5 sm:p-6"
       >
         <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-zinc-400">
           <span :class="item.organizationHighlight ? 'text-forest-400' : ''">{{
@@ -61,7 +61,7 @@ import { selectedWorkItems } from "~/data/site";
         <ol
           v-if="item.workflow"
           aria-label="Planning workflow"
-          class="mt-6 flex flex-col items-center gap-2 rounded-md border border-forest-400/20 bg-forest-950/20 px-4 py-5 text-sm text-forest-100 sm:flex-row sm:justify-evenly"
+          class="mt-6 flex flex-col items-center gap-2 rounded-md border border-forest-400/20 bg-forest-800/40 px-4 py-5 text-sm text-forest-100 sm:flex-row sm:justify-evenly"
         >
           <li
             v-for="(step, index) in item.workflow"

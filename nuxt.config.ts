@@ -23,7 +23,7 @@ export default defineNuxtConfig({
         lang: "en",
       },
       title: "Trey Botard",
-      meta: [{ name: "theme-color", content: "#09090b" }],
+      meta: [{ name: "theme-color", content: "#080F0C" }],
       link: [
         { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
         { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },

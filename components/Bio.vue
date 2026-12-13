@@ -35,7 +35,7 @@ import { siteConfig } from "~/data/site";
     <div class="mt-8 flex flex-wrap gap-3">
       <NuxtLink
         to="/#work"
-        class="rounded bg-forest-600 px-5 py-3 font-medium text-white transition-colors hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
+        class="rounded bg-forest-600 ring-1 ring-inset ring-forest-400/40 px-5 py-3 font-medium text-white transition-colors hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         Selected work
       </NuxtLink>
@@ -43,7 +43,7 @@ import { siteConfig } from "~/data/site";
         :to="siteConfig.linkedinUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="group inline-flex items-center gap-1.5 rounded border border-zinc-700 px-5 py-3 font-medium text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
+        class="group inline-flex items-center gap-1.5 rounded border border-zinc-700 px-5 py-3 font-medium text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-forest-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         <span>LinkedIn</span>
         <span

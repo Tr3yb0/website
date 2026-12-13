@@ -5,7 +5,7 @@ import { connectTopics, siteConfig } from "~/data/site";
 <template>
   <section
     id="connect"
-    class="mt-24 scroll-mt-24 rounded-lg border border-zinc-800 bg-zinc-900/70 p-7"
+    class="mt-24 scroll-mt-24 rounded-lg border border-zinc-800 bg-forest-900/70 p-7"
   >
     <p
       class="font-mono text-xs font-medium uppercase tracking-[0.18em] text-forest-400"
@@ -26,7 +26,7 @@ import { connectTopics, siteConfig } from "~/data/site";
       <li
         v-for="topic in connectTopics"
         :key="topic"
-        class="rounded-full border border-zinc-800 bg-zinc-950/70 px-3 py-1 text-xs text-zinc-300"
+        class="rounded-full border border-zinc-800 bg-forest-950/70 px-3 py-1 text-xs text-zinc-300"
       >
         {{ topic }}
       </li>
@@ -37,7 +37,7 @@ import { connectTopics, siteConfig } from "~/data/site";
         :to="siteConfig.linkedinUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="group inline-flex items-center gap-1.5 rounded bg-forest-600 px-5 py-3 font-medium text-white transition-colors hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
+        class="group inline-flex items-center gap-1.5 rounded bg-forest-600 ring-1 ring-inset ring-forest-400/40 px-5 py-3 font-medium text-white transition-colors hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         <span>LinkedIn</span>
         <span
@@ -51,7 +51,7 @@ import { connectTopics, siteConfig } from "~/data/site";
         :to="siteConfig.githubUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="group inline-flex items-center gap-1.5 rounded border border-zinc-700 px-5 py-3 font-medium text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
+        class="group inline-flex items-center gap-1.5 rounded border border-zinc-700 px-5 py-3 font-medium text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-forest-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400"
       >
         <span>GitHub</span>
         <span

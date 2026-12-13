@@ -14,7 +14,7 @@ const activeSection = useActiveSection();
     </a>
 
     <header
-      class="sticky top-0 z-20 border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur lg:hidden"
+      class="sticky top-0 z-20 border-b border-zinc-800/80 bg-forest-950/90 backdrop-blur lg:hidden"
     >
       <div
         class="mx-auto flex max-w-3xl items-center justify-center px-3 py-1.5 sm:justify-start sm:px-4"
@@ -31,7 +31,7 @@ const activeSection = useActiveSection();
             class="inline-flex min-h-[36px] items-center justify-center rounded px-1 py-1.5 text-[13px] font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-400 sm:px-2.5 sm:text-sm"
             :class="
               activeSection === item.id
-                ? 'bg-forest-950 text-forest-100'
+                ? 'bg-forest-800 text-forest-100'
                 : 'text-zinc-400 hover:bg-zinc-800/70 hover:text-zinc-100'
             "
           >
