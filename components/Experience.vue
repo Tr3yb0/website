@@ -61,5 +61,29 @@ import { experienceItems } from "~/data/site";
         </p>
       </article>
     </div>
+
+    <section class="mt-10 border-t border-forest-400/25 pt-8">
+      <h3 class="font-display text-2xl font-medium tracking-tight text-white">
+        Before software
+      </h3>
+      <div class="mt-4 max-w-2xl space-y-4 leading-7 text-zinc-300">
+        <p>
+          I’ve never had a particularly linear career. I’ve found that a lot of
+          what looks like luck comes from being present, paying attention, and
+          being willing to follow an opportunity when it appears.
+        </p>
+        <p>
+          As a sommelier, I learned to ask the right questions, listen closely,
+          build trust, and make a complex subject approachable. As a Building
+          Information Modeling (BIM) manager, I helped teams adapt to an industry
+          undergoing significant technological change.
+        </p>
+        <p>
+          Both experiences shaped how I work today. I’m still drawn to unfamiliar
+          problems, curious about how people work, and interested in where
+          technology can make a difference.
+        </p>
+      </div>
+    </section>
   </section>
 </template>
