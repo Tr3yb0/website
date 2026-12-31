@@ -18,5 +18,8 @@
     "nuxt": "^4.7.1",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.3.14"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
